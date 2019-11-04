@@ -2,7 +2,8 @@
 
 ### 1. Pre-application instructions
     * Deploying through UQ server with your UQ login details 
-    * Deploying on your own server or localhost by downloading the source code on github in the folder Test.
+    * Deploying on your own server or localhost by downloading the source code on github
+    in the folder Test.
 ### Splash page
     You would be directed to a splash page at first and you would need to click on the 
     Login and Browse Food Now! button.
