@@ -18,8 +18,8 @@
     location and restaurant that the food is selling.
     * You can select the food that you want to buy by clicking on the Book Now link.
 ### Confirmation Page
-    After that, you would be directed to a page with a list of your order and a button for you 
-    to confirm your order
+    After that, you would be directed to a page with a list of your order and a button for 
+    you to confirm your order
 ### Receipt Page
     At the receipt page, there would be a detail of your order and also a button for you to 
     locate the restaurant and would direct you to it
