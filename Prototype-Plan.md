@@ -10,7 +10,7 @@ Based on earlier discussions with the team members we have come out with a few p
 **User Scenario 1**
 
 
-Kathy is looking for a cheap feed to finish her day. She has just heard about the new app SurplusEats and is keen to try it out. She opens the application and keenly selects a store that is open. She finds the UQ Lakes is open and has some food on offer. She then selects a beef burger and checks out. Her phone then opens the map app and directs her to the café. When she gets there, her food is handed to her, and she kindly thanks them and feels good knowing she is helping reduce food that ends in landfill, whilst also saving money. 
+Kathy is looking for a cheap food to finish her day. She has just heard about the new app SurplusEats and is keen to try it out. She opens the application and keenly selects a store that is open. She finds the UQ Lakes is open and has some food on offer. She then selects a beef burger and checks out. Her phone then opens the map app and directs her to the café. When she gets there, her food is handed to her, and she kindly thanks them and feels good knowing she is helping reduce food that ends in landfill, whilst also saving money. 
 
 
 **User Scenario 2**
